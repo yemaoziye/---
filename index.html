@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8e9">
+  <title>暖光和声·能量提振</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./tracks.js" defer></script>
+  <script src="./player.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="intro">
+        <span class="eyebrow">能量提振歌单</span>
+        <h1>暖光和声<span>·</span><wbr>能量提振</h1>
+        <p>轻快的节奏，明亮的旋律。<br>挑一首，给自己打打气。</p>
+        <button id="start" class="start" type="button"><span aria-hidden="true">▶</span> 先听《暖暖》</button>
+      </div>
+      <img src="./assets/sunlit-record.jpg" alt="暖光和声海报上的金色唱片">
+    </header>
+    <section aria-labelledby="playlist-title">
+      <div class="section-head">
+        <h2 id="playlist-title">歌单</h2>
+        <p>10 首歌 <span aria-hidden="true">·</span> 点选歌曲试听</p>
+      </div>
+      <ol id="playlist"></ol>
+      <noscript>开启 JavaScript 后即可使用歌单播放器。</noscript>
+    </section>
+  </main>
+</body>
+</html>
